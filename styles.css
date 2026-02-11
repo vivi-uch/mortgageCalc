@@ -9,18 +9,17 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   max-width: 1000px;
-  margin: 120px auto;
+  margin: 90px auto;
   border-radius: 20px;
   overflow: hidden;
   background-color: #fff;
 }
 
 .info {
-  /* background: #fff; */
   padding: 40px;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 8px;
   width: 500px;
   /* overflow: auto; */
 }
@@ -29,6 +28,7 @@ body {
   display: flex;
   justify-content: space-between;
   font-weight: 700;
+  width: 100%;
 }
 
 .clear {
@@ -61,7 +61,7 @@ body {
 
 .row {
   display: flex;
-  gap: 20px;
+  gap: 2.5rem;
   /* justify-content: space-between; */
   /* margin: 10px 0; */
 }
@@ -69,13 +69,13 @@ body {
 .rowCon {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  /* gap: 18px; */
 }
 
 .radioCon {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 0.5rem;
 }
 
 .radio {
@@ -92,7 +92,7 @@ input[type="radio"].checked {
 }
 
 .calcbtn {
-  margin-top: 20px;
+  margin-top: 0.5rem;
   background: hsl(61, 70%, 52%);
   border: none;
   padding: 14px;
@@ -123,15 +123,16 @@ input[type="radio"].checked {
   flex-direction: column;
   align-items: center;
   margin-top: 90px;
-  gap: 15px;
+  gap: 0.2rem;
   /* justify-content: center; */
 }
 
 .resultCon p {
-  width: 350px;
+  width: 20rem;
+  /* overflow-wrap: break-word; */
   font-weight: 100;
   color: hsl(203, 41%, 72%);
-  font-size: 14px;
+  /* font-size: 14px; */
   text-align: center;
   font-size: 17px;
 }
@@ -171,8 +172,69 @@ input[type="radio"].checked {
   gap: 10px;
 }
 
-@media (min-width: 576px) {
+@media (max-width: 768px) {
+  body {
+    background-color: white;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    border-radius: 0px;
+    margin: 0px;
+    padding: 0px;
+    gap: 10px;
+    /* overflow: auto; */
+  }
+
+  .info {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .header {
+    width: 92%;
+    flex-direction: column;
+    justify-content:baseline;
+    gap: 0px;
+  }
+
+  .clear{
+    display: flex;
+   
+  }
+ 
+
+  .row {
+    flex-direction: column;
+    gap: 0.5rem;
+    /* gap: 5px; */
+  }
+  .inputCon {
+    width: 92%;
+  }
+
+  .radioCon {
+    width: 92%;
+  }
+
+  .calcbtn {
+    width: 92%;
+  }
+
+  .resultCon {
+    border-radius: 0px;
+    overflow: auto;
+
+    /* width: %; */
+    /* padding: 10px; */
+  }
+
+  .resultCon .empty p {
+    width: 18rem;
+  }
+
 }
 
-@media (min-width: 768px) {
-}
+
+/* @media (min-width: 768px) {
+} */
